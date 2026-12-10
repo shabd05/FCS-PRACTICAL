@@ -1,8 +1,8 @@
 FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
 ====================================================================
 Practical No. : 11
-Student       : Devam Ahuja
-Roll No.      : 2610990325
+Student       : Shabd Setia
+Roll No.      : 2610990379
 Group         : G-10 (Sem: 1st, BE CSE)
 Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
 University    : Chitkara University, Punjab
